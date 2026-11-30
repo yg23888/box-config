@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-11-23T07:57:32+08:00",
+ "generated_at": "2026-11-30T09:02:03+08:00",
  "core": {
   "file": "core.json",
-  "sha256": "79e393ab5c5268b76c411d124fedfafa676e041201422989d54be86fe1de78f8",
-  "sites": 62,
+  "sha256": "9029fc4890958e5f02554965b29d545c3d6993a979e3848492a4785db962bd92",
+  "sites": 50,
   "parses": 67,
-  "lives": 42,
+  "lives": 43,
   "flags": 62,
   "ads": 6
  },
@@ -41,11 +41,11 @@
   {
    "name": "创享影视",
    "url": "https://ys.cxkjg.cn/api/provide/tvbox",
-   "ok": true,
-   "sites": 12,
+   "ok": false,
+   "sites": 0,
    "parses": 0,
    "lives": 0,
-   "error": ""
+   "error": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>"
   },
   {
    "name": "cluntop/tvbox",
@@ -60,16 +60,16 @@
    "name": "Lightconer/tvbox-source",
    "url": "https://raw.githubusercontent.com/Lightconer/tvbox-source/main/tvbox.json",
    "ok": true,
-   "sites": 7,
+   "sites": 8,
    "parses": 6,
-   "lives": 8,
+   "lives": 9,
    "error": ""
   },
   {
    "name": "larry-biu/tvbox-config",
    "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/tvbox.json",
    "ok": true,
-   "sites": 3,
+   "sites": 2,
    "parses": 0,
    "lives": 0,
    "error": ""
