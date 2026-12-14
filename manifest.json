@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T08:51:17+08:00",
+ "generated_at": "2026-12-14T16:25:29+08:00",
  "core": {
   "file": "core.json",
-  "sha256": "8cb88daca4c64ab8b89ccce54ae2046688fd301e40beba26c0fb71b2d61739f7",
-  "sites": 51,
+  "sha256": "2d18e2bb03860f1761ca848c25922f9e2a9e6891761892f19cbf2d9bc69d2c01",
+  "sites": 55,
   "parses": 72,
-  "lives": 45,
+  "lives": 44,
   "flags": 62,
   "ads": 6
  },
@@ -41,11 +41,11 @@
   {
    "name": "创享影视",
    "url": "https://ys.cxkjg.cn/api/provide/tvbox",
-   "ok": true,
-   "sites": 1,
+   "ok": false,
+   "sites": 0,
    "parses": 0,
-   "lives": 1,
-   "error": ""
+   "lives": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "name": "cluntop/tvbox",
@@ -60,7 +60,7 @@
    "name": "Lightconer/tvbox-source",
    "url": "https://raw.githubusercontent.com/Lightconer/tvbox-source/main/tvbox.json",
    "ok": true,
-   "sites": 8,
+   "sites": 13,
    "parses": 11,
    "lives": 10,
    "error": ""
