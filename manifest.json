@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T16:25:29+08:00",
+ "generated_at": "2026-12-21T06:03:51+08:00",
  "core": {
   "file": "core.json",
-  "sha256": "2d18e2bb03860f1761ca848c25922f9e2a9e6891761892f19cbf2d9bc69d2c01",
-  "sites": 55,
+  "sha256": "72d63dae2936db7c79ce12c3e8ce16ae78f3a8d4452cd04ea9aba2f226e2395a",
+  "sites": 63,
   "parses": 72,
   "lives": 44,
   "flags": 62,
@@ -51,7 +51,7 @@
    "name": "cluntop/tvbox",
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "ok": true,
-   "sites": 14,
+   "sites": 21,
    "parses": 6,
    "lives": 16,
    "error": ""
@@ -60,7 +60,7 @@
    "name": "Lightconer/tvbox-source",
    "url": "https://raw.githubusercontent.com/Lightconer/tvbox-source/main/tvbox.json",
    "ok": true,
-   "sites": 13,
+   "sites": 14,
    "parses": 11,
    "lives": 10,
    "error": ""
